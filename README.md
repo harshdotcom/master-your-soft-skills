@@ -33,7 +33,10 @@ course in one file that you can send or keep offline.
 3. Push this folder to the `main` branch.
 
 The workflow in `.github/workflows/deploy.yml` builds the site and publishes it.
-Every later push updates it. All links are relative, so it works under any
+Every later push updates it. If
+**Source** stays on "Deploy from a branch", the site shows a short "being published"
+page for about a minute after each push, and then the course.
+All links are relative, so it works under any
 repository name and any domain.
 
 **Anyone on the internet can open a GitHub Pages site**, also when its repository
@@ -49,6 +52,7 @@ is private. (Only GitHub Enterprise Cloud can limit who sees one.)
 | `tools/sources.mjs` | Every source, by its short name |
 | `tools/data.mjs` | The 30-day plan and the occasions |
 | `tools/fig.mjs`, `tools/wear.mjs` | The drawings |
+| `index.html`, `404.html` | A "being published" page, seen only while GitHub publishes the branch itself |
 
 The build stops if a link inside the site is broken, a source is missing or a
 question does not have exactly one right answer.

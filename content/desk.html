@@ -1,0 +1,15 @@
+<article class="wide" id="desk" data-prompts='{{prompts}}'><header class="lh"><p class="where">Practice</p><h1>Speaking desk</h1><p class="lead">Three tools for ten minutes a day. What you type stays in this browser and is sent nowhere.</p></header>
+<section class="tool"><h2 id="timer">Speak against the clock</h2>
+<p id="topic" class="topic">Umbrellas</p>
+<div class="tools"><button type="button" id="newtopic">Another topic</button><label for="secs">Length</label><select id="secs"><option value="20">20 seconds</option><option value="60" selected>1 minute</option><option value="120">2 minutes</option><option value="180">3 minutes</option></select><button type="button" class="btn" id="go">Start</button></div>
+<div class="clock"><svg viewBox="0 0 220 220" role="img" aria-label="Clock"><circle cx="110" cy="110" r="96" class="f-none s-line" stroke-width="10"/><circle id="arc" cx="110" cy="110" r="96" class="f-none s-acc" stroke-width="10" stroke-dasharray="604 604" transform="rotate(-90 110 110)"/><text id="left" x="110" y="126" text-anchor="middle" font-size="48" class="t-ink b">1:00</text></svg><p id="clockmsg" aria-live="polite">Ten seconds to think. Choose a <a href="structure.html">frame</a>. Then press Start and stand up.</p></div></section>
+<section class="tool"><h2 id="check">Check a transcript</h2><p>Record yourself with your phone, turn the speech into text, and paste it here. Some apps remove every "um". If yours does, count those by ear.</p>
+<label for="tx">Your words</label><textarea id="tx" rows="7" spellcheck="false">So, um, I just wanted to say that, like, the project is basically going well. You know, we had some issues with the server, but, um, I think maybe we can kind of finish on Friday, if everybody sort of helps, you know.</textarea>
+<div class="tools"><label for="mins">Seconds you spoke</label><input id="mins" type="number" min="1" max="3600" inputmode="numeric" value="20"></div>
+<div id="res" aria-live="polite"></div><p id="marked"></p>
+<p class="small">The desk marks words that are often fillers or softeners. It cannot know what you meant: "like" is also a verb, and one honest "maybe" is fine. See <a href="cut-and-hedge.html">What to cut, what to keep</a>.</p></section>
+<section class="tool"><h2 id="pace">Set your pace</h2><p>Paste a speech. See how long it takes, or let it scroll at your speed.</p>
+<label for="sp">Your speech</label><textarea id="sp" rows="6">Good morning. In 2019 a colleague and I had to give a presentation. We had forty slides. On the train, my laptop died. We had one sheet of paper and a pen. So we wrote down the three things that mattered. It was the best talk we ever gave. Since then I have started every talk with one sheet of paper.</textarea>
+<div class="tools"><label for="wpm">Words a minute</label><input id="wpm" type="range" min="90" max="220" step="5" value="145"><output id="wpmo" for="wpm">145</output><button type="button" class="btn" id="roll">Scroll it</button></div>
+<p id="pacemsg" aria-live="polite"></p><div id="prompter" hidden><div id="ptext"></div></div></section>
+<noscript><p>The desk needs JavaScript.</p></noscript></article>
